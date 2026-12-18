@@ -1,0 +1,18 @@
+# Build output
+target/
+
+# Local settings (may contain credentials) - see config.example.properties
+config.properties
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+bin/
+out/
+
+# OS
+.DS_Store
